@@ -88,6 +88,14 @@ La migrazione **non è stata eseguita** su Supabase. Va applicata soltanto dopo 
 
 È stato aggiunto anche `supabase/diagnostics/question-editorial-backlog.sql`, un report read-only che restituisce gli ID e i testi dei quesiti da correggere, le fonti mancanti, le spiegazioni generiche o corte, le formulazioni modello, le opzioni non valide e i duplicati dentro ciascuna banca. Usa `to_jsonb` per poter funzionare anche prima che i campi fonte siano aggiunti alle due tabelle.
 
+## Standard editoriale e revisione della tassonomia
+
+Aggiunto `docs/EDITORIAL_STANDARD_QUIZ.md` con gerarchia delle fonti, requisiti minimi per ogni quesito, criteri di unicità globale, standard per le banche dei mezzi e controlli di approvazione.
+
+La verifica delle fonti istituzionali conferma che il vincolo di 11 voci è una struttura del catalogo didattico del prodotto e non una classificazione ufficiale identica tra i due Corpi. L'organizzazione dei Carabinieri e quella della Guardia di Finanza hanno articolazioni e livelli differenti.
+
+**Nuovo blocco esplicito sulla migrazione catalogo Carabinieri:** le sette voci aggiunte nel file SQL non vanno considerate approvate solo perché hanno un URL istituzionale. In particolare, la voce "Comando Carabinieri per la Tutela Agroalimentare" può sovrapporsi gerarchicamente al CUFAA: prima dell'applicazione occorre validare denominazione, livello e dipendenza. La migrazione resta non applicata; nessun record live è stato modificato.
+
 ## Correzioni sito-only
 
 - Eliminato il workflow di build APK Android.
