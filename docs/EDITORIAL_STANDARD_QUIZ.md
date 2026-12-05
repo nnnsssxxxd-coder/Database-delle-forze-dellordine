@@ -24,7 +24,7 @@ Fonti iniziali di riferimento:
 - Guardia di Finanza, reparti: https://www.gdf.gov.it/it/chi-siamo/organizzazione/reparti
 - Guardia di Finanza, reparti operativi: https://www.gdf.gov.it/it/chi-siamo/organizzazione/reparti/reparti-operativi
 - Codice di procedura penale (D.P.R. 447/1988): https://www.normattiva.it/eli/id/1988/10/24/088G0492/CONSOLIDATED
-- Compiti della Guardia di Finanza (D.Lgs. 68/2001): https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2001-03-19;68
+- Compiti della Guardia di Finanza (D.Lgs. 68/2001): https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=001G0124&atto.dataPubblicazioneGazzetta=2001-03-26&bloccoAggiornamentoBreadCrumb=true&dataVigenza=01%2F01%2F2025&generaTabId=true&qId=&tabID=&tipoDettaglio=singolavigenza&title=lbl.dettaglioAtto
 
 Questi collegamenti sono un punto di partenza, non una citazione sufficiente per qualunque domanda. Ogni quesito deve indicare il passaggio puntuale che sostiene la risposta.
 
