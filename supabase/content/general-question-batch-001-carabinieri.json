@@ -1,0 +1,69 @@
+{
+  "batch_id": "general-001-carabinieri",
+  "status": "candidate_for_editorial_review",
+  "scope": "general",
+  "checked_on": "2026-12-05",
+  "exact_duplicate_check": "No exact prompt duplicates found in the active Carabinieri general bank. Semantic review remains required.",
+  "questions": [
+    {
+      "service_branch": "carabinieri",
+      "prompt": "Nell’organizzazione territoriale dell’Arma, quale presidio è espressamente elencato?",
+      "options": ["Scuola Ufficiali", "Stazioni", "Comando Generale", "Centro Lingue Estere"],
+      "correct_index": 1,
+      "category": "organizzazione_territoriale",
+      "difficulty": "base",
+      "explanation": "Le Stazioni sono indicate nella componente territoriale dell’organizzazione dell’Arma. Le scuole e i centri formativi appartengono invece all’area addestrativa.",
+      "source_url": "https://www.carabinieri.it/chi-siamo/oggi/organizzazione",
+      "source_note": "Pagina istituzionale «Organizzazione dell’Arma dei Carabinieri», sezione «Territoriale»: tra le componenti elencate compare la voce «Stazioni». Verificata il 05/12/2026.",
+      "editorial_status": "candidate"
+    },
+    {
+      "service_branch": "carabinieri",
+      "prompt": "Quale istituto è indicato nell’organizzazione addestrativa per la formazione degli ufficiali?",
+      "options": ["Scuola Ufficiali", "Scuola Forestale Carabinieri", "Centro Carabinieri Cinofili", "Centro Sportivo"],
+      "correct_index": 0,
+      "category": "formazione",
+      "difficulty": "base",
+      "explanation": "La Scuola Ufficiali è espressamente elencata nell’organizzazione addestrativa dell’Arma. Le altre opzioni indicano strutture con ambiti formativi o funzionali differenti.",
+      "source_url": "https://www.carabinieri.it/chi-siamo/oggi/organizzazione",
+      "source_note": "Pagina istituzionale «Organizzazione dell’Arma dei Carabinieri», sezione «Addestrativa»: la voce «Scuola Ufficiali» è riportata tra le strutture della componente.",
+      "editorial_status": "candidate"
+    },
+    {
+      "service_branch": "carabinieri",
+      "prompt": "In quale ambito organizzativo dell’Arma è collocato il Raggruppamento Operativo Speciale?",
+      "options": ["Organizzazione territoriale", "Organizzazione addestrativa", "Organizzazione mobile e speciale", "Reparti per esigenze specifiche"],
+      "correct_index": 2,
+      "category": "organizzazione_mobile_speciale",
+      "difficulty": "intermedia",
+      "explanation": "Il Raggruppamento Operativo Speciale compare nella componente mobile e speciale dell’organizzazione dell’Arma, non nell’elenco dei presidi territoriali o degli istituti addestrativi.",
+      "source_url": "https://www.carabinieri.it/chi-siamo/oggi/organizzazione",
+      "source_note": "Pagina istituzionale «Organizzazione dell’Arma dei Carabinieri», sezione «Mobile e Speciale»: il Raggruppamento Operativo Speciale è elencato tra le unità della componente.",
+      "editorial_status": "candidate"
+    },
+    {
+      "service_branch": "carabinieri",
+      "prompt": "Quale comando dell’Arma è dedicato alla tutela del patrimonio culturale?",
+      "options": ["Comando Carabinieri per la Tutela della Salute", "Comando Carabinieri per la Tutela del Patrimonio Culturale", "Raggruppamento Operativo Speciale", "Comando delle Scuole"],
+      "correct_index": 1,
+      "category": "specialita",
+      "difficulty": "base",
+      "explanation": "La tutela del patrimonio culturale è affidata al relativo Comando Carabinieri specializzato. Non va confuso con i comandi che operano in materia sanitaria o addestrativa.",
+      "source_url": "https://www.carabinieri.it/chi-siamo/oggi/organizzazione",
+      "source_note": "Pagina istituzionale «Organizzazione dell’Arma dei Carabinieri», sezione «Mobile e Speciale»: è indicato il Comando Carabinieri per la Tutela del Patrimonio Culturale.",
+      "editorial_status": "candidate"
+    },
+    {
+      "service_branch": "carabinieri",
+      "prompt": "Quale istituto dell’Arma è specificamente dedicato alle tecniche investigative?",
+      "options": ["Centro Lingue Estere", "Centro Sportivo", "Istituto Superiore di Tecniche Investigative", "Scuola Ufficiali"],
+      "correct_index": 2,
+      "category": "formazione_specialistica",
+      "difficulty": "intermedia",
+      "explanation": "L’Istituto Superiore di Tecniche Investigative è elencato tra gli istituti di specializzazione dell’organizzazione addestrativa e ha una denominazione direttamente riferita alle tecniche investigative.",
+      "source_url": "https://www.carabinieri.it/chi-siamo/oggi/organizzazione",
+      "source_note": "Pagina istituzionale «Organizzazione dell’Arma dei Carabinieri», sezione «Addestrativa» e voce «Ispettorato degli Istituti di Specializzazione»: è elencato l’Istituto Superiore di Tecniche Investigative.",
+      "editorial_status": "candidate"
+    }
+  ]
+}
