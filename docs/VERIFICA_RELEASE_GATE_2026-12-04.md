@@ -96,6 +96,14 @@ La verifica delle fonti istituzionali conferma che il vincolo di 11 voci è una 
 
 **Nuovo blocco esplicito sulla migrazione catalogo Carabinieri:** le sette voci aggiunte nel file SQL non vanno considerate approvate solo perché hanno un URL istituzionale. In particolare, la voce "Comando Carabinieri per la Tutela Agroalimentare" può sovrapporsi gerarchicamente al CUFAA: prima dell'applicazione occorre validare denominazione, livello e dipendenza. La migrazione resta non applicata; nessun record live è stato modificato.
 
+## Primo lotto di contenuti candidati
+
+Aggiunti due file JSON separati:
+- `supabase/content/general-question-batch-001-carabinieri.json`: 5 quesiti generali Carabinieri;
+- `supabase/content/general-question-batch-001-finanza.json`: 5 quesiti generali Guardia di Finanza.
+
+I quesiti hanno quattro opzioni distinte, indice risposta valido, spiegazione specifica, URL HTTPS e nota fonte puntuale. La validazione automatica dei due JSON è riuscita; una query read-only sulle banche generali live non ha trovato duplicati testuali esatti. Il controllo semantico resta da fare. I record sono marcati `candidate`: non sono stati importati nel database e non sono ancora conteggiati tra i quesiti approvati.
+
 ## Correzioni sito-only
 
 - Eliminato il workflow di build APK Android.
