@@ -1,0 +1,69 @@
+{
+  "batch_id": "general-001-finanza",
+  "status": "candidate_for_editorial_review",
+  "scope": "general",
+  "checked_on": "2026-12-05",
+  "exact_duplicate_check": "No exact prompt duplicates found in the active Guardia di Finanza general bank. Semantic review remains required.",
+  "questions": [
+    {
+      "service_branch": "finanza",
+      "prompt": "Quale organo della Guardia di Finanza svolge funzioni di alta direzione, pianificazione e controllo delle attività del Corpo?",
+      "options": ["Comando Generale", "Comando Provinciale", "Stazione Navale", "Sezione Aerea"],
+      "correct_index": 0,
+      "category": "organizzazione",
+      "difficulty": "base",
+      "explanation": "Il Comando Generale è indicato come organo con funzioni di alta direzione, pianificazione, programmazione, indirizzo e controllo. Gli altri elementi sono articolazioni territoriali o operative.",
+      "source_url": "https://www.gdf.gov.it/it/chi-siamo/organizzazione/reparti",
+      "source_note": "Pagina istituzionale «Reparti» della Guardia di Finanza: il primo punto descrive il Comando Generale e ne specifica le funzioni di alta direzione, pianificazione, programmazione, indirizzo e controllo.",
+      "editorial_status": "candidate"
+    },
+    {
+      "service_branch": "finanza",
+      "prompt": "Su quali livelli di competenza si articola il dispositivo territoriale della Guardia di Finanza?",
+      "options": ["Comunale, circondariale e regionale", "Interregionale, regionale e provinciale", "Nazionale, europeo e internazionale", "Provinciale, marittimo e aeroportuale"],
+      "correct_index": 1,
+      "category": "organizzazione_territoriale",
+      "difficulty": "intermedia",
+      "explanation": "La descrizione istituzionale individua Comandi Interregionali, Comandi Regionali e Comandi Provinciali. Le altre combinazioni non corrispondono ai livelli elencati nella struttura territoriale.",
+      "source_url": "https://www.gdf.gov.it/it/chi-siamo/organizzazione/reparti/reparti-operativi/reparti-territoriali",
+      "source_note": "Pagina istituzionale «Reparti territoriali»: il dispositivo è descritto come articolato su comandi con competenza interregionale, regionale e provinciale.",
+      "editorial_status": "candidate"
+    },
+    {
+      "service_branch": "finanza",
+      "prompt": "Quale tra le seguenti strutture è indicata dalla Guardia di Finanza tra gli organi direttamente esecutivi del servizio?",
+      "options": ["Nuclei di polizia economico-finanziaria", "Uffici anagrafe comunali", "Comandi di polizia locale", "Uffici giudiziari circondariali"],
+      "correct_index": 0,
+      "category": "reparti_operativi",
+      "difficulty": "base",
+      "explanation": "I Nuclei di polizia economico-finanziaria sono elencati tra gli organi direttamente esecutivi del servizio. Le altre strutture non appartengono all'organizzazione della Guardia di Finanza descritta dalla fonte.",
+      "source_url": "https://www.gdf.gov.it/it/chi-siamo/organizzazione/reparti",
+      "source_note": "Pagina istituzionale «Reparti» della Guardia di Finanza: tra gli organi direttamente esecutivi del servizio sono elencati i nuclei di polizia economico-finanziaria.",
+      "editorial_status": "candidate"
+    },
+    {
+      "service_branch": "finanza",
+      "prompt": "Quali strutture della Guardia di Finanza curano il reclutamento e assicurano l’addestramento di base e la post-formazione?",
+      "options": ["Soltanto i Comandi Provinciali", "Comandi, Istituti di Istruzione e Centro di Reclutamento", "Esclusivamente le Sezioni Aeree", "Soltanto le Stazioni Navali"],
+      "correct_index": 1,
+      "category": "formazione_reclutamento",
+      "difficulty": "intermedia",
+      "explanation": "La fonte attribuisce queste funzioni a comandi, Istituti di Istruzione e Centro di Reclutamento. Le strutture operative aeronavali non sono indicate come titolari generali di tali compiti.",
+      "source_url": "https://www.gdf.gov.it/it/chi-siamo/organizzazione/reparti",
+      "source_note": "Pagina istituzionale «Reparti» della Guardia di Finanza: il punto relativo a comandi, Istituti di Istruzione e Centro di Reclutamento specifica gestione del reclutamento, addestramento di base e post-formazione.",
+      "editorial_status": "candidate"
+    },
+    {
+      "service_branch": "finanza",
+      "prompt": "A che cosa sono destinati i reparti di supporto tecnico, logistico e amministrativo della Guardia di Finanza?",
+      "options": ["A sostituire i reparti territoriali nell’attività investigativa", "A svolgere esclusivamente controlli doganali", "A sostenere il funzionamento delle strutture centrali e periferiche", "A gestire soltanto il reclutamento"],
+      "correct_index": 2,
+      "category": "supporto_organizzativo",
+      "difficulty": "intermedia",
+      "explanation": "I reparti di supporto tecnico, logistico e amministrativo assicurano attività di supporto e funzionamento a favore delle strutture organizzative centrali e periferiche.",
+      "source_url": "https://www.gdf.gov.it/it/chi-siamo/organizzazione/reparti",
+      "source_note": "Pagina istituzionale «Reparti» della Guardia di Finanza: il punto sui reparti di supporto tecnico, logistico e amministrativo ne descrive la funzione a favore delle strutture centrali e periferiche.",
+      "editorial_status": "candidate"
+    }
+  ]
+}
